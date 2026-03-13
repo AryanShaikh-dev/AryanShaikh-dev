@@ -1,62 +1,89 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Aryan Shaikh</h1>
+<h3 align="center">B.Tech AI & Data Science Student | Java Full-Stack Developer | Problem Solver</h3>
 
-<!--
-**Aaryan13-hub/Aaryan13-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+I am a <b>2nd Year B.Tech student in Artificial Intelligence & Data Science at Vishwakarma Institute of Technology</b> with a strong interest in <b>Java-based full-stack development and scalable backend systems</b>.
+<br><br>
+I enjoy building real-world applications using <b>Spring Boot, React, and modern databases</b>, and I am passionate about creating solutions that combine <b>software engineering with AI-powered systems</b>.
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-### B.Tech AI & Data Science Student | Java Full-Stack Developer | Problem Solver
-
-I am a **2nd Year B.Tech student in Artificial Intelligence & Data Science at Vishwakarma Institute of Technology** with a strong interest in **Java-based full-stack development and scalable backend systems**.  
-
-I enjoy building real-world applications using **Spring Boot, React, and modern databases**, and I am passionate about creating solutions that combine **software engineering with AI-powered systems**.
+---
 
 # 🚀 Tech Stack
 
-### Programming Languages
-- Java (Intermediate)
-- C++ (Intermediate)
-- JavaScript
-- Python
+### 💻 Programming Languages
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
+</p>
 
-### Frontend
-- HTML
-- CSS
-- JavaScript
-- React (Beginner)
+### 🎨 Frontend
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
+</p>
 
-### Backend
-- Spring Boot
-- Spring Security
-- Microservices Architecture
-- REST APIs
-- JPA / Hibernate
+### ⚙️ Backend
+<p>
+<img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
+</p>
 
-### Databases
-- MySQL
-- MongoDB
-- Firebase  
+### 🗄 Databases
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="50"/>
+<img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40"/>
+</p>
+
+### 🛠 Tools
+<p>
+<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
+<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" width="40"/>
+</p>
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=aaryan13-hub&show_icons=true&theme=tokyonight"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aaryan13-hub&theme=tokyonight"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaryan13-hub&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
 
 # 🌐 Connect With Me
 
-LinkedIn  
-https://www.linkedin.com/in/aryan-shaikh-b9305b340/
+<p align="left">
 
-Instagram  
-https://www.instagram.com/aryan_shaikh_1305
+<a href="https://www.linkedin.com/in/aryan-shaikh-b9305b340/">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40"/>
+</a>
 
-Portfolio  
-https://aryans-port.lovable.app/
+<a href="https://www.instagram.com/aryan_shaikh_1305">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40"/>
+</a>
+
+<a href="https://www.geeksforgeeks.org/profile/aryan125k5wm">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" width="40"/>
+</a>
+
+<a href="https://www.topcoder.com/members/411030">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" width="40"/>
+</a>
+
+</p>
 
 ---
 
