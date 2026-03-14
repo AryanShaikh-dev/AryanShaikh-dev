@@ -132,7 +132,7 @@ A **full-stack online bookstore** with an **AI-powered recommendation system** t
 
 #### 🔗 Links
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/aaryan13-hub/online-bookstore)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/aaryan13-hub/Online_bookstore)
 
 </td>
 
