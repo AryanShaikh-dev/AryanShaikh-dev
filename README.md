@@ -2,9 +2,9 @@
 <h3 align="center">B.Tech AI & Data Science Student | Java Full-Stack Developer | Problem Solver</h3>
 
 <p align="center">
-I am a <b>2nd Year B.Tech student in Artificial Intelligence & Data Science at Vishwakarma Institute of Technology</b> with a strong interest in <b>Java-based full-stack development and scalable backend systems</b>.
+A <b>full-stack Java developer</b> focused on building <b>scalable backend systems</b> and efficient web applications.
 <br><br>
-I enjoy building real-world applications using <b>Spring Boot, React, and modern databases</b>, and I am passionate about creating solutions that combine <b>software engineering with AI-powered systems</b>.
+Strong interest in developing Real-world solutions  using <b>Spring Boot, React, and modern databases</b>, with a focus on integrating <b>software engineering and AI-driven systems</b>.
 </p>
 
 ---
@@ -219,20 +219,20 @@ Radiator **Automated Inspection System**
 
 <p align="left">
 
-<a href="https://www.linkedin.com/in/aryan-shaikh-b9305b340/">
+<a href="https://www.linkedin.com/in/aryan-shaikh-b9305b340/" style="margin-right:20px;">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40"/>
 </a>
 
-<a href="https://www.instagram.com/aryan_shaikh_1305">
+<a href="https://www.instagram.com/aryan_shaikh_1305" style="margin-right:20px;">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" width="40"/>
 </a>
 
-<a href="https://www.geeksforgeeks.org/profile/aryan125k5wm">
+<a href="https://www.geeksforgeeks.org/profile/aryan125k5wm" style="margin-right:20px;">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" width="40"/>
 </a>
 
-<a href="https://www.topcoder.com/members/411030">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" width="40"/>
+<a href="https://leetcode.com/AaryanCoder/" style="margin-right:20px;">
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/leetcode.svg" width="40"/>
 </a>
 
 </p>
