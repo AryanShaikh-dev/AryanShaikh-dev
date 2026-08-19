@@ -204,27 +204,28 @@ Radiator **Automated Inspection System**
 
 # 📊 GitHub Stats
 
+<table>
+  <tr>
+    <td>
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=aaryan13-hub&show_icons=true&theme=tokyonight&hide_border=true"
+        alt="Aryan's GitHub Stats"
+      />
+    </td>
+    <td>
+      <img
+        src="https://github-readme-streak-stats-eight.vercel.app/?user=aaryan13-hub&theme=tokyonight&hide_border=true"
+        alt="Aryan's GitHub Streak"
+      />
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-
-<img
-  src="https://github-stats-extended.vercel.app/api?username=aaryan13-hub&show_icons=true&theme=tokyonight&hide_border=true"
-  alt="Aryan's GitHub Stats"
-/>
-
-<img
-  src="https://github-readme-streak-stats-eight.vercel.app/?user=aaryan13-hub&theme=tokyonight&hide_border=true"
-  alt="Aryan's GitHub Streak"
-/>
-
-</p>
-
-<p align="center">
-
-<img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=aaryan13-hub&layout=compact&theme=tokyonight&hide_border=true"
-  alt="Aryan's Top Languages"
-/>
-
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=aaryan13-hub&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Aryan's Top Languages"
+  />
 </p>
 
 ---
