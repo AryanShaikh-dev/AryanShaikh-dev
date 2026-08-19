@@ -201,15 +201,29 @@ Radiator **Automated Inspection System**
 
 🏠 **Web Project**  
 **Real Estate Platform** (NoBroker-style marketplace)
+
 # 📊 GitHub Stats
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aaryan13-hub&show_icons=true&theme=tokyonight"/>
+<img
+  src="https://github-stats-extended.vercel.app/api?username=aaryan13-hub&show_icons=true&theme=tokyonight&hide_border=true"
+  alt="Aryan's GitHub Stats"
+/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aaryan13-hub&theme=tokyonight"/>
+<img
+  src="https://github-readme-streak-stats-eight.vercel.app/?user=aaryan13-hub&theme=tokyonight&hide_border=true"
+  alt="Aryan's GitHub Streak"
+/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaryan13-hub&layout=compact&theme=tokyonight"/>
+</p>
+
+<p align="center">
+
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=aaryan13-hub&layout=compact&theme=tokyonight&hide_border=true"
+  alt="Aryan's Top Languages"
+/>
 
 </p>
 
